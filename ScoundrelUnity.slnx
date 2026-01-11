@@ -1,0 +1,4 @@
+﻿<Solution>
+  <Project Path="Scoundrel.Core.csproj" />
+  <Project Path="Scoundrel.Unity.csproj" />
+</Solution>
